@@ -19,13 +19,13 @@ Taking attendance by hand is slow and easy to fake. This app replaces it with fa
 
 ## Key Features
 
-- 🎥 **Real-time recognition** in the browser through WebRTC (`streamlit-webrtc`)
-- 📝 **Self-service registration** that captures several face samples and averages them into one stored signature
-- ⚡ **Fast matching** with cosine similarity on 512-dimensional InsightFace embeddings
-- 🟩🟥 **Visual feedback**: green boxes for known people, red for unknown
-- ☁️ **Redis-backed storage** of signatures and attendance logs (works with Redis Cloud or a local Redis)
-- 📊 **Attendance reports** with daily in/out times and time spent on site
-- 🔐 **No credentials in code**: connection settings come from environment variables
+-  **Real-time recognition** in the browser through WebRTC (`streamlit-webrtc`)
+-  **Self-service registration** that captures several face samples and averages them into one stored signature
+-  **Fast matching** with cosine similarity on 512-dimensional InsightFace embeddings
+-  **Visual feedback**: green boxes for known people, red for unknown
+-  **Redis-backed storage** of signatures and attendance logs (works with Redis Cloud or a local Redis)
+-  **Attendance reports** with daily in/out times and time spent on site
+-  **No credentials in code**: connection settings come from environment variables
 
 ## Tech Stack
 
